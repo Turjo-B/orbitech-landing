@@ -126,13 +126,13 @@ const ORBITECH = {
             "icon": "translate",
             "title": "Translation & Localization",
             "desc": "Good translation is not simply about changing words from one language to another. Our language specialists preserve meaning, context, tone, and cultural nuance so your content feels natural wherever it is used.",
-            "meta": "Meaning · Context · Cultural nuance"
+            "meta": "‌‌‌"
         },
         {
             "icon": "mtpe",
             "title": "Machine Translation Post Editing",
             "desc": "We bring human judgment to machine generated translations. Our specialists review and refine content for accuracy, fluency, grammar, and natural expression while keeping the original meaning intact.",
-            "meta": "Accuracy · Fluency · Natural expression"
+            "meta": "‌‌‌"
         },
         {
             "icon": "collect",
@@ -144,7 +144,7 @@ const ORBITECH = {
             "icon": "qa",
             "title": "Data Quality & Validation",
             "desc": "Quality is not something we check only at the end. It is part of the process from start to finish. Our review and validation workflows help detect inconsistencies, reduce errors, and maintain the reliability your AI project depends on.",
-            "meta": "Review · Validation · Consistency"
+            "meta": "‌‌‌"
         }
     ],
     "languageFlags": {
@@ -342,6 +342,7 @@ const ORBITECH = {
                 "Next.js",
                 "TypeScript",
                 "JavaScript",
+                "Flutter",
                 "Tailwind CSS",
                 "Vite",
                 "React Native",
@@ -478,44 +479,24 @@ const ORBITECH = {
   /* ======================================================================
      🔴 7. TEAM
      --------------------------------------------------------------------
+     `bio`   — optional approved biography.
      `photo` — path to a real image, e.g. "assets/img/team/asha.jpg".
                 Leave as null to render the generated initials placeholder.
      ====================================================================== */
   team: [
     {
-      name: "A. Rahman",                                   // 🔴 PLACEHOLDER
-      role: "Founder & Managing Director",
-      bio: "Fifteen years in multilingual data operations. Leads client strategy and keeps delivery honest across both service lines.",
+      name: "Tasfia Tasnim",
+      role: "Founder & CEO",
       photo: null
     },
     {
-      name: "M. Chowdhury",                                // 🔴 PLACEHOLDER
-      role: "Head of Data Solutions",
-      bio: "Runs the annotation and linguistics network. Built the vetting process that keeps first-pass acceptance above 98%.",
+      name: "Arman Al Abir",
+      role: "Co-Founder & POM (Project Operations Manager)",
       photo: null
     },
     {
-      name: "S. Ahmed",                                    // 🔴 PLACEHOLDER
-      role: "Head of Engineering",
-      bio: "Full-stack and platform background. Owns architecture and delivery standards for every client engagement.",
-      photo: null
-    },
-    {
-      name: "N. Islam",                                    // 🔴 PLACEHOLDER
-      role: "Operations Lead",
-      bio: "Keeps four to six concurrent projects on schedule. Designed the at-risk flagging that replaced manual check-ins.",
-      photo: null
-    },
-    {
-      name: "T. Hasan",                                    // 🔴 PLACEHOLDER
-      role: "Lead AI Engineer",
-      bio: "Works across model integration, evaluation harnesses and the retrieval systems behind our clients' AI products.",
-      photo: null
-    },
-    {
-      name: "R. Karim",                                    // 🔴 PLACEHOLDER
-      role: "Quality & Linguistics Manager",
-      bio: "Sets quality bars per project and manages the reviewer layer. Specialist in low-resource language sourcing.",
+      name: "Mubashshir Hasnain Belal",
+      role: "Co-Founder & CTO (Chief Technology Officer)",
       photo: null
     }
   ],

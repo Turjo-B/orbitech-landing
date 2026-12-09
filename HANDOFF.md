@@ -1,22 +1,40 @@
 # Orbitech handoff
 
-Last updated: 2026-10-28 (Asia/Dhaka).
+Last updated: 2026-12-02 (Asia/Dhaka).
 
 ## Start here
 
 Read `AGENTS.md` for the file map and durable requirements. Workspace:
-`E:\OrbiTech\orbitech`. This is an existing static company landing page, not a
-new app. The latest task cleaned up an accidental attempt to run this folder as
-a React app: corrected the README server command and restored the original
-test-only `package.json`. No React/Vite source, config, lockfile or `node_modules`
-was present to remove. Website code and project context files were retained.
+`E:\OrbiTech\orbitech`. The company landing page runs as static HTML, CSS and
+JavaScript. The latest website update centered each leadership name and placed
+its title directly below it in 1rem type.
 
 The user iterates directly on the website and values visible, polished results.
 Consult before substantial new design directions, then complete approved work.
 Do not silently add copy, fictional company information or deferred features.
 
+## Shohojatri competition proposal
+
+- On 2026-11-26, created `output/pdf/Shohojatri_Competition_Proposal_Draft.pdf`
+  from the user's requirements image and `Solo_Leveling_Deliverables.pdf`.
+  Verified eight English pages in the required order, checked text bounds and
+  page numbering, and reviewed all eight rendered pages.
+- Before submission, fill team and track details, verify the Bangladesh evidence,
+  confirm the Applink API and flow, and finalize pricing, partner commitments and
+  demo evidence. SMS reminders and the subscription are draft proposals. Pilot
+  figures are targets.
+
 ## Current implemented state
 
+- The team section shows Tasfia Tasnim, Arman Al Abir and Mubashshir Hasnain
+  Belal in the supplied order. Each card centers the name, followed by its title
+  in 1rem type. Cards use initials until photos are supplied and support optional
+  bios. On 2026-12-02, Node VM checks verified the card order, supplied titles,
+  markup order, configured alignment and font size, and optional bio and photo
+  rendering. JavaScript syntax, intro, sky, application-form checks and
+  `git diff --check` passed. Browser visual QA remains open. Headless Chrome
+  timed out, the in-app browser was unavailable, and automatic review blocked
+  access to the existing Edge window because it contained unrelated tabs.
 - Application notification recipient and intended Google account are
   mhbt24803@gmail.com. Backend now rejects failed CV uploads, and the frontend
   reports rejected or invalid server responses as errors instead of success.
@@ -64,7 +82,7 @@ Do not silently add copy, fictional company information or deferred features.
   alongside the user's requested languages. The description is above the grids.
   Wide desktop layouts use four columns per continent; smaller screens adapt.
   "22 shown here · full coverage on request" is highlighted.
-- Framework toolkit: 32 tools across Frontend & Product, Backend & Data,
+- Framework toolkit: 33 tools across Frontend & Product, Backend & Data,
   AI & Engineering, Infrastructure & Delivery; filter buttons and count.
 - Full-page polish: quieter metric strips, unified surfaces, stronger project
   hierarchy, improved hero rhythm, forms/footer/mobile styling. Existing copy retained.
@@ -86,7 +104,7 @@ Do not silently add copy, fictional company information or deferred features.
    verify intro handoff, font loading, header threshold, spacing, overflow,
    language grids, toolkit filters, keyboard navigation and forms. Full browser
    QA of the latest polish has not been completed.
-2. **Launch content:** real contact details, team information, social links,
+2. **Launch content:** real contact details, optional team bios and photos, social links,
    SEO canonical/social URLs and image assets, structured data, `robots.txt` and
    `sitemap.xml` still need review. Current source includes `.example` domains
    and other marked placeholders. Ask for missing facts; do not fabricate them.
@@ -131,7 +149,9 @@ node scripts/check-toolkit.cjs
 - Handoff check: logo geometry, late font measurements, scroll-unlock ordering,
   stationary hero reveal and repeated teardown.
 - Sky check: intro coordination, meteors, reduced motion, hidden/offscreen pause, resize.
-- Toolkit check: 32 tools/four groups, filters, pressed states, reset, selected projects.
+- Toolkit check: four groups, filters, pressed states, reset and selected projects.
+  On 2026-12-02 it failed before the leadership edits because its expected count
+  is 32 and the existing Flutter entry brings the total to 33.
 - These are Node VM/mocked DOM checks, not browser rendering tests. The latest
   header threshold still needs browser validation.
 - `verify.js` requires Playwright and a browser installation. It currently uses

@@ -28,7 +28,7 @@ how much damage a wrong value causes.
 2. **Contact details** — nobody can reach you until these are real.
 3. **Google Apps Script URL** — the application form does nothing without it.
 4. **Case studies** — check the named/anonymised status of each with the client.
-5. **Team** — names, roles, bios, photos.
+5. **Team** — add approved bios and photos when available.
 6. **In-demand skills** — dated content; set a reminder to refresh it.
 7. **Tagline and headings** — worth iterating on, but nothing breaks meanwhile.
 8. **Social links, legal pages, OG image.**
@@ -184,10 +184,10 @@ in matching order so a reader can scan across. `points` is four differentiator
 cards, auto-numbered `01`–`04`.
 
 ### `team`
-Name, role, bio, photo.
+Name and role, with an optional bio and photo.
 
 ```js
-{ name: "A. Rahman", role: "Founder", bio: "…", photo: null }
+{ name: "Tasfia Tasnim", role: "Founder & CEO", photo: null }
 ```
 
 `photo: null` renders generated initials over a nebula gradient — a deliberate,

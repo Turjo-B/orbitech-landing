@@ -304,11 +304,11 @@
       return '<article class="card card--interactive team-card" data-reveal ' +
              'style="--reveal-delay:' + (i * 60) + 'ms">' +
                '<div class="team-card__avatar">' + avatar + '</div>' +
-               '<div>' +
+               '<div class="team-card__details">' +
+                 '<h3 class="team-card__name">' + esc(m.name) + '</h3>' +
                  '<p class="team-card__role">' + esc(m.role) + '</p>' +
-                 '<h3 class="team-card__name" style="margin-top:var(--s-1)">' + esc(m.name) + '</h3>' +
                '</div>' +
-               '<p class="team-card__bio">' + esc(m.bio) + '</p>' +
+               (m.bio ? '<p class="team-card__bio">' + esc(m.bio) + '</p>' : '') +
              '</article>';
     }).join(""));
   }

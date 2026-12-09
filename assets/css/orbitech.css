@@ -675,13 +675,16 @@ p { text-wrap: pretty; }
     var(--c-elevated);
 }
 
-.team-card__name { font-size: var(--t-lg); }
+.team-card__details { text-align: center; }
+
+.team-card__name { font-size: var(--t-lg); text-wrap: balance; }
 
 .team-card__role {
-  font-family: var(--font-mono);
-  font-size: var(--t-xs);
-  letter-spacing: var(--ls-wide);
-  text-transform: uppercase;
+  margin-top: var(--s-2);
+  font-size: var(--t-base);
+  font-weight: 600;
+  line-height: 1.45;
+  text-wrap: balance;
   color: var(--c-accent);
 }
 
